@@ -12,7 +12,7 @@
     "dependencies": {
         "@poveroh/redis": "*",
         "@poveroh/types": "*",
-        "bullmq": "^5.61.2"
+        "bullmq": "^6.9.0"
     },
     "devDependencies": {
         "@poveroh/tsconfig": "*",
